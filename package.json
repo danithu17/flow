@@ -1,0 +1,19 @@
+{
+  "name": "flowstate-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flowstate Studio water playground — web and Android builds",
+  "scripts": {
+    "prepare:web": "node scripts/prepare-web.js",
+    "test": "playwright test",
+    "android:build": "npm run prepare:web && npx cap add android && npx cap sync android && cd android && chmod +x gradlew && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "@playwright/test": "^1.56.1"
+  }
+}
