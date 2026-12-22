@@ -1,0 +1,9 @@
+{
+  "appId": "com.pixelwave.flowstate",
+  "appName": "Flowstate Studio",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
